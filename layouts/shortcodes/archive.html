@@ -1,0 +1,31 @@
+{{- /* Archive index: posts by year & month, categories and tags.
+       Replaces the Liquid-based _pages/archive.md from the Jekyll site. */ -}}
+{{- $posts := where site.RegularPages "Section" "blog" -}}
+<h2 id="by-year--month">By Year &amp; Month</h2>
+{{- range $posts.GroupByDate "2006" }}
+  <h3 id="year-{{ .Key }}">{{ .Key }} <small>({{ len .Pages }})</small></h3>
+  {{- range .Pages.GroupByDate "January" }}
+    <details class="archive-month">
+      <summary>{{ .Key }} <small>({{ len .Pages }})</small></summary>
+      <ul>
+        {{- range .Pages }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <small>· {{ .Date.Format "2 Jan" }}</small></li>
+        {{- end }}
+      </ul>
+    </details>
+  {{- end }}
+{{- end }}
+
+<h2 id="by-category">By Category</h2>
+<p class="term-cloud">
+{{- range site.Taxonomies.categories.ByCount }}
+  <a href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <small>{{ .Count }}</small></a>
+{{- end }}
+</p>
+
+<h2 id="by-tag">By Tag</h2>
+<p class="term-cloud">
+{{- range site.Taxonomies.tags.Alphabetical }}
+  <a href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <small>{{ .Count }}</small></a>
+{{- end }}
+</p>

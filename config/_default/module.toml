@@ -1,0 +1,36 @@
+[hugoVersion]
+  extended = false
+  min = "0.167.0"
+
+[[imports]]
+  path = "github.com/nunocoracao/blowfish/v3"
+
+# Default mounts (must be redeclared once any mount is defined)
+[[mounts]]
+  source = "assets"
+  target = "assets"
+[[mounts]]
+  source = "static"
+  target = "static"
+[[mounts]]
+  source = "layouts"
+  target = "layouts"
+[[mounts]]
+  source = "content"
+  target = "content"
+[[mounts]]
+  source = "data"
+  target = "data"
+[[mounts]]
+  source = "i18n"
+  target = "i18n"
+[[mounts]]
+  source = "archetypes"
+  target = "archetypes"
+
+# Images live in static/assets/images so the old /assets/images/... URLs keep
+# working, and are also mounted into the asset pipeline so Blowfish can
+# resize them (figure shortcode, feature images).
+[[mounts]]
+  source = "static/assets/images"
+  target = "assets/assets/images"

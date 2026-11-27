@@ -1,0 +1,43 @@
+# Netlify redirects
+
+# Subdomains (carried over from the Jekyll site)
+https://resume.luispuerto.net/* https://luispuerto.net/resume/:splat 301!
+http://resume.luispuerto.net/* https://luispuerto.net/resume/:splat 301!
+https://pdf-resume.luispuerto.net/* https://www.dropbox.com/s/tba5d4eeja4vt2i/Luis%20Puerto%20Resume.pdf?dl=0/:splat 301!
+http://pdf-resume.luispuerto.net/* https://www.dropbox.com/s/tba5d4eeja4vt2i/Luis%20Puerto%20Resume.pdf?dl=0/:splat 301!
+https://webmail.luispuerto.net/* https://mail.infomaniak.com/:splat 301!
+http://webmail.luispuerto.net/* https://mail.infomaniak.com/:splat 301!
+
+# Old Jekyll pagination: /blog/pageN/ -> /blog/page/N/
+/blog/page2/ /blog/page/2/ 301
+/blog/page2 /blog/page/2/ 301
+/blog/page3/ /blog/page/3/ 301
+/blog/page3 /blog/page/3/ 301
+/blog/page4/ /blog/page/4/ 301
+/blog/page4 /blog/page/4/ 301
+/blog/page5/ /blog/page/5/ 301
+/blog/page5 /blog/page/5/ 301
+/blog/page6/ /blog/page/6/ 301
+/blog/page6 /blog/page/6/ 301
+/blog/page7/ /blog/page/7/ 301
+/blog/page7 /blog/page/7/ 301
+/blog/page8/ /blog/page/8/ 301
+/blog/page8 /blog/page/8/ 301
+/blog/page9/ /blog/page/9/ 301
+/blog/page9 /blog/page/9/ 301
+/blog/page10/ /blog/page/10/ 301
+/blog/page10 /blog/page/10/ 301
+/blog/page11/ /blog/page/11/ 301
+/blog/page11 /blog/page/11/ 301
+/blog/page12/ /blog/page/12/ 301
+/blog/page12 /blog/page/12/ 301
+
+# Old jekyll-archives year/month pages -> archive page
+/archive/2017/* /archive/#year-2017 301
+/archive/2017 /archive/#year-2017 301
+/archive/2018/* /archive/#year-2018 301
+/archive/2018 /archive/#year-2018 301
+/archive/2019/* /archive/#year-2019 301
+/archive/2019 /archive/#year-2019 301
+/archive/2020/* /archive/#year-2020 301
+/archive/2020 /archive/#year-2020 301

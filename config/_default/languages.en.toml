@@ -1,0 +1,27 @@
+disabled = false
+locale = "en-US"
+label = "English"
+weight = 1
+title = "Luis Puerto"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  description = "DataScience | GIS | RemoteSensing | Coding | Research | EnvEngineering"
+
+[params.author]
+  name = "Luis Puerto"
+  email = "luis@luispuerto.net"
+  image = "assets/images/pages/20121231-035-ol.jpg"
+  imageQuality = 96
+  headline = "Forest engineer · Data science · GIS · Remote sensing"
+  bio = "Born in Ponferrada, Spain. An Engineer interested in Science and Technology. Fascinated about almost everything. Currently in Zürich, Switzerland."
+  links = [
+    { email = "mailto:luis@luispuerto.net" },
+    { bluesky = "https://bsky.app/profile/luispuerto.net" },
+    { mastodon = "https://mastodon.social/@lpuerto" },
+    { linkedin = "https://www.linkedin.com/in/lpuerto" },
+    { github = "https://github.com/luispuerto" },
+  ]

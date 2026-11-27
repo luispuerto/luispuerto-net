@@ -1,0 +1,73 @@
+colorScheme = "crimson"
+defaultAppearance = "light"
+autoSwitchAppearance = true
+enableSearch = true
+enableCodeCopy = true
+disableImageOptimization = false
+defaultBackgroundImage = "assets/images/pages/header-splash.jpg"
+defaultFeaturedImage = "assets/images/pages/teaser-default.jpg"
+mainSections = ["blog"]
+description = "DataScience | GIS | RemoteSensing | Coding | Research | EnvEngineering"
+copyright = "© { year } Luis Puerto · Content [CC BY-NC-SA 4.0](/license/) · Code MIT"
+
+[header]
+  layout = "fixed-fill-blur"
+
+[footer]
+  showMenu = true
+  showCopyright = true
+  showThemeAttribution = true
+  showAppearanceSwitcher = true
+  showScrollToTop = true
+
+[homepage]
+  layout = "landing"
+  homepageImage = "assets/images/pages/header-splash.jpg"
+  showRecent = true
+  showRecentItems = 6
+  showMoreLink = true
+  showMoreLinkDest = "/blog/"
+  cardView = true
+  cardViewScreenWidth = false
+
+[article]
+  showDate = true
+  showDateUpdated = true
+  showAuthor = true
+  showHero = true
+  heroStyle = "big"
+  showBreadcrumbs = false
+  showDraftLabel = true
+  showHeadingAnchors = true
+  showPagination = true
+  showReadingTime = true
+  showTableOfContents = false
+  showTaxonomies = true
+  showCategories = true
+  showTags = true
+  showWordCount = false
+  showComments = false
+  showRelatedContent = true
+  relatedContentLimit = 3
+
+[list]
+  showHero = false
+  showBreadcrumbs = false
+  showSummary = true
+  showCards = true
+  groupByYear = true
+  cardView = false
+
+[sitemap]
+  excludedKinds = []
+
+[taxonomy]
+  showTermCount = true
+
+[term]
+  showTableOfContents = false
+  groupByYear = true
+  cardView = false
+
+[verification]
+  google = "jjMVmbIBjdTcxr1DVW7rWIVXyPRoOUMxkRBZ8ilkgqg"

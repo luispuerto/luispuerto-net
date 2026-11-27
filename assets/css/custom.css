@@ -1,0 +1,167 @@
+/* ---------------------------------------------------------------------------
+   Fonts
+   Site font: Avenir Next (installed on Apple devices; commercial, so not
+   self-hosted). Nunito Sans is the free fallback for everyone else.
+   Signature: Mr Dafoe. Both web fonts are self-hosted (OFL) from Google Fonts.
+   --------------------------------------------------------------------------- */
+@font-face {
+  font-family: 'Mr Dafoe';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/mr-dafoe-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Mr Dafoe';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/mr-dafoe-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: italic;
+  font-weight: 200 1000;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/fonts/nunito-sans-italic-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: italic;
+  font-weight: 200 1000;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/fonts/nunito-sans-italic-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 200 1000;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/fonts/nunito-sans-normal-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 200 1000;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/fonts/nunito-sans-normal-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --font-sans: "Avenir Next", "Avenir", "Nunito Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji";
+  --default-font-family: var(--font-sans);
+}
+html, body { font-family: var(--font-sans); }
+
+/* Name on the landing hero (heroCaption) */
+.signature {
+  font-family: "Mr Dafoe", cursive;
+  font-weight: 400;
+  font-size: clamp(5rem, 13vw, 9rem);
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  padding: 0 0.2em; /* keeps the script swashes from clipping */
+}
+
+/* Site title in the top bar */
+.main-menu > a[href="/"] {
+  font-family: "Mr Dafoe", cursive;
+  font-weight: 400;
+  font-size: 2rem;
+  line-height: 1.2;
+  padding: 0 0.15em;
+  overflow: visible;
+}
+
+/* Landing hero: taller photo framed on the face, text pushed below it */
+#landing-hero-background { height: clamp(640px, 95vh, 1000px); }
+#landing-hero-background img { object-position: 62% 12%; }
+#landing-hero-background > div { background-color: rgba(var(--color-neutral), 0.35); }
+.dark #landing-hero-background > div { background-color: rgba(var(--color-neutral-800), 0.45); }
+#landing-hero-background ~ section { padding-top: clamp(16rem, 42vh, 30rem); }
+
+/* Utility classes carried over from Minimal Mistakes so converted posts keep
+   their layout (kramdown {: .x} attributes became Goldmark {.x}). */
+
+.align-left { float: left; margin: 0.25rem 1.5rem 1rem 0; max-width: 45%; }
+.align-right { float: right; margin: 0.25rem 0 1rem 1.5rem; max-width: 45%; }
+.align-center { display: block; margin-left: auto; margin-right: auto; text-align: center; }
+figure.align-center img { margin-left: auto; margin-right: auto; }
+@media (max-width: 640px) {
+  .align-left, .align-right { float: none; margin: 1rem auto; max-width: 100% !important; width: auto !important; }
+}
+.prose h2, .prose h3, .prose h4, .prose hr { clear: both; }
+
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.large { font-size: 1.125em; }
+.x-large { font-size: 1.25em; }
+.xx-large { font-size: 1.5em; }
+.gigantic { font-size: 2.5em; line-height: 1.2; }
+.nowrap { white-space: nowrap; }
+
+.notice--warning, .notice--danger, .notice--info, .notice--success, .notice {
+  padding: 0.75rem 1rem;
+  border-left: 4px solid;
+  border-radius: 0.375rem;
+}
+.notice, .notice--info { background: rgba(59, 130, 246, 0.1); border-color: rgb(59, 130, 246); }
+.notice--warning { background: rgba(245, 158, 11, 0.12); border-color: rgb(245, 158, 11); }
+.notice--danger { background: rgba(239, 68, 68, 0.1); border-color: rgb(239, 68, 68); }
+.notice--success { background: rgba(34, 197, 94, 0.1); border-color: rgb(34, 197, 94); }
+
+.gallery-caption { text-align: center; font-size: 0.875em; opacity: 0.8; margin-top: 0; }
+
+/* Home page feature row */
+.feature-row { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); margin-top: 2rem; }
+.prose .feature-card { display: flex; flex-direction: column; gap: 0.5rem; text-decoration: none; color: inherit;
+  border-radius: 0.5rem; padding: 0 0 1rem; overflow: hidden; background: rgba(var(--color-neutral-100), 0.6); }
+.dark .prose .feature-card { background: rgba(var(--color-neutral-800), 0.6); }
+.prose .feature-card img { margin: 0; aspect-ratio: 16 / 9; object-fit: cover; width: 100%; }
+.prose .feature-card strong, .prose .feature-card span { padding: 0 1rem; }
+.prose .feature-card strong { font-size: 1.25em; }
+.prose .feature-card:hover strong { text-decoration: underline; }
+
+/* Archive page */
+.archive-month summary { cursor: pointer; font-weight: 600; }
+.archive-month ul { margin-top: 0.25rem; }
+.term-cloud { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; }
+.term-cloud small { opacity: 0.6; }
+
+/* Minimal Mistakes raw-HTML figure grids */
+figure.half, figure.third { display: grid; gap: 0.5rem; }
+figure.half { grid-template-columns: repeat(2, 1fr); }
+figure.third { grid-template-columns: repeat(3, 1fr); }
+figure.half img, figure.third img { margin: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* Landing home: hashtag line and left-aligned card text */
+.hashtags { font-size: 0.95em; line-height: 1.9; opacity: 0.85; text-align: center; }
+.feature-card { text-align: left; }
+
+/* Inline code: grey instead of the (red/rose) secondary colour, so it doesn't
+   look like a link. Code inside a link keeps the link colour. */
+.prose :not(pre) > code {
+  color: rgba(var(--color-neutral-700), 1);
+  background-color: rgba(var(--color-neutral-200), 0.7);
+  border-radius: 0.3em;
+  padding: 0.1em 0.35em;
+  font-weight: 500;
+}
+.dark .prose :not(pre) > code {
+  color: rgba(var(--color-neutral-200), 1);
+  background-color: rgba(var(--color-neutral-700), 0.7);
+}
+.prose a code, .dark .prose a code { color: inherit; }

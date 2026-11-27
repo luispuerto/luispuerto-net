@@ -1,0 +1,38 @@
+[[main]]
+  name = "About Me"
+  pageRef = "/aboutme"
+  weight = 10
+[[main]]
+  name = "Résumé"
+  pageRef = "/resume"
+  weight = 20
+[[main]]
+  name = "Blog"
+  pageRef = "/blog"
+  weight = 30
+[[main]]
+  name = "Archive"
+  pageRef = "/archive"
+  weight = 40
+[[main]]
+  name = "Contact"
+  pageRef = "/contact"
+  weight = 50
+[[main]]
+  identifier = "search"
+  weight = 99
+  [main.params]
+    action = "search"
+
+[[footer]]
+  name = "License"
+  pageRef = "/license"
+  weight = 10
+[[footer]]
+  name = "Tags"
+  pageRef = "/archive/tags"
+  weight = 20
+[[footer]]
+  name = "Categories"
+  pageRef = "/archive/categories"
+  weight = 30

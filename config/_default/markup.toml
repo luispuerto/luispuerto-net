@@ -1,0 +1,25 @@
+[goldmark]
+  [goldmark.renderer]
+    unsafe = true
+  [goldmark.parser]
+    [goldmark.parser.attribute]
+      block = true
+      title = true
+  [goldmark.extensions]
+    [goldmark.extensions.typographer]
+      disable = false
+    [goldmark.extensions.passthrough]
+      enable = true
+      [goldmark.extensions.passthrough.delimiters]
+        block = [['\[', '\]'], ['$$', '$$']]
+        inline = [['\(', '\)']]
+
+[highlight]
+  noClasses = false
+  lineNos = false
+  codeFences = true
+  guessSyntax = true
+
+[tableOfContents]
+  startLevel = 2
+  endLevel = 4
