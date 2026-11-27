@@ -23,16 +23,3 @@
   weight = 99
   [main.params]
     action = "search"
-
-[[footer]]
-  name = "License"
-  pageRef = "/license"
-  weight = 10
-[[footer]]
-  name = "Tags"
-  pageRef = "/archive/tags"
-  weight = 20
-[[footer]]
-  name = "Categories"
-  pageRef = "/archive/categories"
-  weight = 30

@@ -13,5 +13,34 @@ featureimagecaption: '*A virgin forest of White Pine* from [page 623](https://ar
 > **In that moment, it seemed like a good idea.**
 >
 > — [Ignacio Escolar](https://en.wikipedia.org/wiki/Ignacio_Escolar)
+{.archive-quote}
 
-{{< archive >}}
+## By Year & Month
+
+{{< archive part="years" >}}
+
+## Categories
+
+### By Size
+
+{{< archive part="terms" taxonomy="categories" sort="count" >}}
+
+### Alphabetically
+
+{{< archive part="terms" taxonomy="categories" sort="alpha" >}}
+
+## Tags
+
+{{< archive part="cloud" taxonomy="tags" >}}
+
+### By Size
+
+{{< archive part="terms" taxonomy="tags" sort="count" >}}
+
+### Alphabetically
+
+{{< archive part="terms" taxonomy="tags" sort="alpha" >}}
+
+## All Posts
+
+{{< archive part="posts" >}}

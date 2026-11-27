@@ -1,0 +1,47 @@
+{{- /* Override of Blowfish v3.11 footer, modelled on the old Jekyll
+       (Minimal Mistakes) footer: a "Follow" row with icons, then copyright
+       with the licence icons, site links and "Powered by".
+       Icons: Font Awesome Free (CC BY 4.0), mounted as a Hugo module (module.toml). */ -}}
+{{- $muted := "text-neutral-500 dark:text-neutral-400" -}}
+{{- $link := "site-footer-link hover:text-primary-600 dark:hover:text-primary-400" -}}
+<footer id="site-footer" class="py-10 print:hidden text-sm {{ $muted }}">
+
+  {{/* Follow row */}}
+  <nav aria-label="Follow" class="footer-follow flex flex-wrap items-center justify-center gap-x-5 gap-y-2 pb-4">
+    <strong class="text-neutral-700 dark:text-neutral-300">Follow:</strong>
+    {{- range site.Params.footer.follow }}
+      <a class="{{ $link }}" href="{{ .url }}" rel="me noopener noreferrer" target="_blank">{{ partial "icon.html" .icon }}{{ .label }}</a>
+    {{- end }}
+    <a class="{{ $link }}" href="{{ "feed.xml" | relURL }}">{{ partial "icon.html" "fa/solid/square-rss" }}Feed</a>
+  </nav>
+
+  {{/* Copyright + licences, site links, powered by */}}
+  <div class="footer-meta flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center">
+    <a class="{{ $link }} footer-license" href="{{ "license/" | relURL }}" title="Code: MIT (OSI approved) · Content: CC BY-NC-SA 4.0">
+      {{ partial "icon.html" "fa/regular/copyright" }}{{ now.Year }} {{ site.Params.Author.name }}
+      <span class="footer-license-icons" aria-hidden="true">
+        {{ partial "icon.html" "fa/brands/osi" }}
+        {{ partial "icon.html" "fa/brands/creative-commons" }}{{ partial "icon.html" "fa/brands/creative-commons-by" }}{{ partial "icon.html" "fa/brands/creative-commons-nc" }}{{ partial "icon.html" "fa/brands/creative-commons-sa" }}
+      </span>
+    </a>
+    <span aria-hidden="true">|</span>
+    <a class="{{ $link }}" href="{{ "archive/tags/" | relURL }}">{{ partial "icon.html" "fa/solid/tags" }}Tags</a>
+    <span aria-hidden="true">|</span>
+    <a class="{{ $link }}" href="{{ "archive/categories/" | relURL }}">{{ partial "icon.html" "fa/solid/folder-open" }}Categories</a>
+    {{- with site.Params.footer.sourceCode }}
+    <span aria-hidden="true">|</span>
+    <a class="{{ $link }}" href="{{ . }}" rel="noopener noreferrer" target="_blank">{{ partial "icon.html" "fa/solid/code" }}Source Code</a>
+    {{- end }}
+    <span aria-hidden="true">|</span>
+    <span>Powered by
+      <a class="{{ $link }} underline" href="https://gohugo.io/" target="_blank" rel="noopener noreferrer">Hugo</a>,
+      <a class="{{ $link }} underline" href="https://www.netlify.com/" target="_blank" rel="noopener noreferrer">Netlify</a> &amp;
+      <a class="{{ $link }} underline" href="https://blowfish.page/" target="_blank" rel="noopener noreferrer">Blowfish</a>.
+    </span>
+  </div>
+
+  {{/* Extend footer - eg. for extra scripts, etc. */}}
+  {{ if templates.Exists "partials/extend-footer.html" }}
+    {{ partialCached "extend-footer.html" . }}
+  {{ end }}
+</footer>

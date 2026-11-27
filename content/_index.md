@@ -30,7 +30,7 @@ description: "DataScience | GIS | RemoteSensing | Coding | Research | EnvEnginee
     <span>Forest Engineer specialized in Geographic Information Systems and Remote Sensing technologies. What I've done and what is my professional background.</span>
   </a>
   <a class="feature-card" href="/blog/">
-    <img src="/assets/images/pages/splash-featurerow-blog.jpg" alt="My Blog" class="nozoom">
+    <img src="/assets/images/pages/card-blog-forest.jpg" alt="My Blog" class="nozoom">
     <strong>My Blog</strong>
     <span>Personal and professional blog about my life and interests. I hope you enjoy my ideas and points of view.</span>
   </a>

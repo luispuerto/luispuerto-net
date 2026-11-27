@@ -1,0 +1,27 @@
+{{- /* Override of Blowfish v3.11 sharing-links.html: same plain share links
+       (no third-party scripts), but centred under the text column and in each
+       network's brand colour (styles in custom.css, .share-*). */ -}}
+{{- with .Params.sharingLinks | default (.Site.Params.article.sharingLinks | default false) }}
+  {{- $links := hugo.Data.sharing }}
+  {{- $pageURL := urlquery $.Permalink }}
+  {{- $pageTitle := urlquery $.Title }}
+  {{- $mastodonURL := replace $pageURL "+" "%20" }}
+  {{- $mastodonTitle := replace $pageTitle "+" "%20" }}
+  <section class="share-links print:hidden" aria-label="Share">
+    <span class="share-label">Share</span>
+    {{- range . }}
+      {{- $key := . }}
+      {{- with index $links . }}
+        <a
+          class="share-button share-{{ $key }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          href="{{ if eq .icon "mastodon" }}{{ printf .url $mastodonURL $mastodonTitle | safeURL }}{{ else }}{{ printf .url $pageURL $pageTitle | safeURL }}{{ end }}"
+          title="{{ i18n .title }}"
+          aria-label="{{ i18n .title }}">
+          {{ partial "icon.html" .icon }}
+        </a>
+      {{- end }}
+    {{- end }}
+  </section>
+{{- end }}

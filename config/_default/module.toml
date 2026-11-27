@@ -5,6 +5,15 @@
 [[imports]]
   path = "github.com/nunocoracao/blowfish/v3"
 
+# Font Awesome Free SVGs (icons CC BY 4.0), usable as {{< icon "fa/brands/github" >}}
+# or {{ partial "icon.html" "fa/solid/house" }}. Only icons actually used end up
+# in the pages (inlined SVG); no CSS, webfont or JS is loaded.
+[[imports]]
+  path = "github.com/FortAwesome/Font-Awesome"
+  [[imports.mounts]]
+    source = "svgs"
+    target = "assets/icons/fa"
+
 # Default mounts (must be redeclared once any mount is defined)
 [[mounts]]
   source = "assets"

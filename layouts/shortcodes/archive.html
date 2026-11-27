@@ -1,31 +1,83 @@
-{{- /* Archive index: posts by year & month, categories and tags.
-       Replaces the Liquid-based _pages/archive.md from the Jekyll site. */ -}}
+{{- /* Archive page building blocks, mirroring the old Jekyll /archive/ page.
+       part="years"  grid of years with their months and post counts
+       part="terms"  taxonomy index; taxonomy="tags|categories", sort="count|alpha"
+       part="cloud"  tag cloud sized by post count (random order, like before)
+       part="posts"  every post grouped by year and month (anchor targets
+                     for the year/month links, which used to be separate pages) */ -}}
+{{- $part := .Get "part" -}}
 {{- $posts := where site.RegularPages "Section" "blog" -}}
-<h2 id="by-year--month">By Year &amp; Month</h2>
-{{- range $posts.GroupByDate "2006" }}
-  <h3 id="year-{{ .Key }}">{{ .Key }} <small>({{ len .Pages }})</small></h3>
-  {{- range .Pages.GroupByDate "January" }}
-    <details class="archive-month">
-      <summary>{{ .Key }} <small>({{ len .Pages }})</small></summary>
+
+{{- if eq $part "years" }}
+<ul class="taxonomy__index">
+  {{- range $posts.GroupByDate "2006" }}
+  {{- $year := .Key }}
+  <li>
+    <a href="#posts-{{ $year }}"><strong>{{ $year }}</strong> <span class="taxonomy__count">{{ len .Pages }}</span></a>
+    <ul class="subtaxonomy__index">
+      {{- range .Pages.GroupByDate "01 January" }}
+      {{- $num := substr .Key 0 2 }}{{ $name := substr .Key 3 }}
+      <li><a href="#posts-{{ $year }}-{{ $num }}"><strong>{{ $name }}</strong> <span class="taxonomy__count">{{ len .Pages }}</span></a></li>
+      {{- end }}
+    </ul>
+  </li>
+  {{- end }}
+</ul>
+
+{{- else if eq $part "terms" }}
+{{- $tax := index site.Taxonomies (.Get "taxonomy") }}
+{{- $terms := cond (eq (.Get "sort") "count") $tax.ByCount $tax.Alphabetical }}
+<ul class="taxonomy__index">
+  {{- range $terms }}
+  <li><a href="{{ .Page.RelPermalink }}"><strong>{{ .Page.Title }}</strong> <span class="taxonomy__count">{{ .Count }}</span></a></li>
+  {{- end }}
+</ul>
+
+{{- else if eq $part "cloud" }}
+{{- $tax := index site.Taxonomies (.Get "taxonomy") }}
+{{- $total := 0 }}{{ range $tax }}{{ $total = add $total .Count }}{{ end }}
+<p class="tag__cloud">
+  {{- range shuffle $tax.ByCount }}
+  <span style="font-size: {{ add 1 (div (mul (float .Count) 12) $total) | lang.FormatNumber 2 }}em"><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></span>
+  {{- end }}
+</p>
+
+{{- else if eq $part "posts" }}
+{{- /* One accordion item per year (Blowfish accordion styling). The year/month
+       links above open the matching year and scroll to it (script below). */}}
+<div class="archive-posts border border-neutral-200 dark:border-neutral-700 rounded-lg overflow-hidden">
+  {{- range $posts.GroupByDate "2006" }}
+  {{- $year := .Key }}
+  <details id="posts-{{ $year }}" class="group border-none" data-accordion-item>
+    <summary class="flex w-full cursor-pointer items-center justify-between gap-4 px-4 py-3 text-left text-lg font-semibold text-neutral-900 dark:text-neutral-100">
+      <span>{{ $year }} <span class="taxonomy__count">{{ len .Pages }}</span></span>
+      <span class="accordion-chevron ms-auto flex h-5 w-5 items-center justify-center print:hidden">{{ partial "icon.html" "chevron-down" }}</span>
+    </summary>
+    <div class="px-4 pb-4">
+      {{- range .Pages.GroupByDate "01 January" }}
+      <h4 id="posts-{{ $year }}-{{ substr .Key 0 2 }}">{{ substr .Key 3 }}</h4>
       <ul>
         {{- range .Pages }}
-          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <small>· {{ .Date.Format "2 Jan" }}</small></li>
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="taxonomy__count">{{ .Date.Format "2 Jan" }}</span></li>
         {{- end }}
       </ul>
-    </details>
+      {{- end }}
+    </div>
+  </details>
   {{- end }}
+</div>
+<script>
+  (() => {
+    const openTarget = () => {
+      const id = decodeURIComponent(location.hash.slice(1));
+      if (!id.startsWith("posts-")) return;
+      const el = document.getElementById(id);
+      if (!el) return;
+      const year = el.closest("details");
+      if (year && !year.open) year.open = true;
+      el.scrollIntoView({ block: "start" });
+    };
+    window.addEventListener("hashchange", openTarget);
+    openTarget();
+  })();
+</script>
 {{- end }}
-
-<h2 id="by-category">By Category</h2>
-<p class="term-cloud">
-{{- range site.Taxonomies.categories.ByCount }}
-  <a href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <small>{{ .Count }}</small></a>
-{{- end }}
-</p>
-
-<h2 id="by-tag">By Tag</h2>
-<p class="term-cloud">
-{{- range site.Taxonomies.tags.Alphabetical }}
-  <a href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <small>{{ .Count }}</small></a>
-{{- end }}
-</p>

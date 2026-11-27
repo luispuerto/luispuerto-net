@@ -53,8 +53,9 @@ end
 # kramdown IAL "{: .a .b style="x" #id}" -> [classes, other attrs string]
 def parse_ial(ial)
   inner = ial.sub(/\A\{:\s*/, '').sub(/\s*\}\z/, '')
-  classes = inner.scan(/(?<![\w"'])\.([\w-]+)/).flatten
-  id = inner[/(?<![\w"'])#([\w-]+)/, 1]
+  bare = inner.gsub(/"[^"]*"|'[^']*'/, '') # ignore ".x"/"#x" inside quoted values (e.g. colours)
+  classes = bare.scan(/(?<![\w"'])\.([\w-]+)/).flatten
+  id = bare[/(?<![\w"'])#([\w-]+)/, 1]
   kv = parse_kv(inner)
   [classes, id, kv]
 end

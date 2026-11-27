@@ -14,11 +14,16 @@ copyright = "© { year } Luis Puerto · Content [CC BY-NC-SA 4.0](/license/) · 
   layout = "fixed-fill-blur"
 
 [footer]
-  showMenu = true
-  showCopyright = true
-  showThemeAttribution = true
   showAppearanceSwitcher = true
   showScrollToTop = true
+  # Footer is a custom partial (layouts/partials/footer.html)
+  sourceCode = "https://github.com/luispuerto/luispuerto.net"
+  follow = [
+    { label = "Bluesky", icon = "fa/brands/bluesky", url = "https://bsky.app/profile/luispuerto.net" },
+    { label = "Mastodon", icon = "fa/brands/mastodon", url = "https://mastodon.social/@lpuerto" },
+    { label = "LinkedIn", icon = "fa/brands/linkedin", url = "https://www.linkedin.com/in/lpuerto" },
+    { label = "GitHub", icon = "fa/brands/github", url = "https://github.com/luispuerto" },
+  ]
 
 [homepage]
   layout = "landing"
@@ -47,11 +52,12 @@ copyright = "© { year } Luis Puerto · Content [CC BY-NC-SA 4.0](/license/) · 
   showTags = true
   showWordCount = false
   showComments = false
-  showRelatedContent = true
+  showRelatedContent = false # enabled for blog posts via cascade in content/blog/_index.md
   relatedContentLimit = 3
 
 [list]
-  showHero = false
+  showHero = true
+  heroStyle = "big"
   showBreadcrumbs = false
   showSummary = true
   showCards = true

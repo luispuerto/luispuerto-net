@@ -7,6 +7,7 @@ timeZone = "UTC"
 enableRobotsTXT = true
 enableEmoji = true
 summaryLength = 30
+capitalizeListTitles = false
 buildDrafts = false
 buildFuture = false
 

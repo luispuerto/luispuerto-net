@@ -1,0 +1,19 @@
+{{- /* Override of Blowfish's code block hook. Same markup (so the copy button
+       keeps working), plus a terminal-window frame for shell languages.
+       Title: ```shell {title="~/projects"} — defaults to "Terminal". */ -}}
+{{- $title := or .Attributes.title "" -}}
+{{- $lang := or .Type "text" -}}
+{{- $shells := slice "shell" "sh" "bash" "zsh" "fish" "console" "shell-session" "terminal" "powershell" "ps1" -}}
+{{- $isShell := in $shells (lower $lang) -}}
+{{- $hlLang := cond (eq (lower $lang) "terminal") "shell" $lang -}}
+<div class="highlight-wrapper{{ if $isShell }} terminal-window{{ end }}">
+  {{- if $isShell }}
+    <div class="terminal-bar" aria-hidden="true">
+      <div class="terminal-dots"><span></span><span></span><span></span></div>
+      <div class="terminal-title">{{ $title | default "Terminal" }}</div>
+    </div>
+  {{- else }}
+    {{- with $title }}<div class="codeblock-title">{{ . }}</div>{{ end }}
+  {{- end }}
+  {{- transform.Highlight .Inner $hlLang .Options -}}
+</div>
