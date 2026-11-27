@@ -3,7 +3,7 @@
 
 # One-off converter: Jekyll (Minimal Mistakes) posts/pages -> Hugo (Blowfish).
 #
-#   ruby tools/jekyll2hugo.rb ../luispuerto-net .
+#   ruby tools/jekyll2hugo.rb ../luispuerto-net-jekyll .
 #
 # - Front matter is mapped to Hugo/Blowfish keys.
 # - {% include figure|video|gallery %} become Blowfish/Hugo shortcodes.
@@ -16,7 +16,7 @@ require 'date'
 require 'time'
 require 'fileutils'
 
-SRC = File.expand_path(ARGV[0] || '../luispuerto-net')
+SRC = File.expand_path(ARGV[0] || '../luispuerto-net-jekyll')
 DST = File.expand_path(ARGV[1] || '.')
 
 $warnings = []

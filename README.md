@@ -265,7 +265,7 @@ The migration kept the Jekyll URLs:
 [`tools/jekyll2hugo.rb`][converter] converted the Jekyll posts and pages: it maps the front matter to Hugo/Blowfish, turns `{% include figure|video|gallery %}` into shortcodes, and converts kramdown attributes (`{: .class}`) into Goldmark attributes or inline HTML. It was a one-off, but it's kept for reference:
 
 ```shell
-ruby tools/jekyll2hugo.rb ../luispuerto-net .
+ruby tools/jekyll2hugo.rb ../luispuerto-net-jekyll .
 ```
 
 ## Built With
