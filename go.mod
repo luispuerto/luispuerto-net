@@ -1,4 +1,4 @@
-module github.com/luispuerto/luispuerto.net
+module github.com/luispuerto/luispuerto-net
 
 go 1.27.4
 

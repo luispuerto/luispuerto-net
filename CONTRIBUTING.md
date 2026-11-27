@@ -21,7 +21,7 @@ There could be two kinds of pull request, for the code or for the content.
 2. Please verify that there are no broken links in your post or corrections to a post, or any other content. You can use a link checker such as [lychee][] (`lychee public/`) or [`htmltest`][htmltest] on the built site.
 3. If you fix a typo or a mistake, thank you! Small corrections are always welcome.
 
-[issues]: https://github.com/luispuerto/luispuerto.net/issues
+[issues]: https://github.com/luispuerto/luispuerto-net/issues
 [code of conduct]: CODE_OF_CONDUCT.md
 [readme]: README.md
 [lychee]: https://github.com/lycheeverse/lychee

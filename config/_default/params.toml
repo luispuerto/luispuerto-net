@@ -17,7 +17,7 @@ copyright = "© { year } Luis Puerto · Content [CC BY-NC-SA 4.0](/license/) · 
   showAppearanceSwitcher = true
   showScrollToTop = true
   # Footer is a custom partial (layouts/partials/footer.html)
-  sourceCode = "https://github.com/luispuerto/luispuerto.net"
+  sourceCode = "https://github.com/luispuerto/luispuerto-net"
   follow = [
     { label = "Bluesky", icon = "fa/brands/bluesky", url = "https://bsky.app/profile/luispuerto.net" },
     { label = "Mastodon", icon = "fa/brands/mastodon", url = "https://mastodon.social/@lpuerto" },

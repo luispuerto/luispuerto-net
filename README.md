@@ -4,7 +4,7 @@
 [![Hugo](https://img.shields.io/badge/hugo-0.170-ff4088.svg?logo=hugo)][Hugo]
 [![Blowfish](https://img.shields.io/badge/theme-Blowfish%20v3.11-0ea5e9.svg)][Blowfish]
 [![Font Awesome](https://img.shields.io/badge/icons-Font%20Awesome%207-538dd7.svg?logo=fontawesome)][FontAwesome]
-[![GitHub](https://img.shields.io/github/license/luispuerto/luispuerto.net?label=code%20license&logo=open-source-initiative&color=#3DA639)][LICENSE]
+[![GitHub](https://img.shields.io/github/license/luispuerto/luispuerto-net?label=code%20license&logo=open-source-initiative&color=#3DA639)][LICENSE]
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/content%20license-CC%20BY--NC--SA%204.0-lightgrey?logo=creative-commons)][LICENSE4CONTENT]
 
 [![blog feed](https://img.shields.io/badge/feed-blog-yellow?style=social&logo=rss)][feed]
@@ -47,8 +47,8 @@ This is the source code of my personal site [luispuerto.net][]. It's built with 
 You can get a copy of this repo running the following in your terminal:
 
 ```shell
-git clone https://github.com/luispuerto/luispuerto.net.git
-cd luispuerto.net
+git clone https://github.com/luispuerto/luispuerto-net.git
+cd luispuerto-net
 ```
 
 ### Prerequisites
@@ -346,7 +346,7 @@ I would like to specially acknowledge Nuno Coração's work on Blowfish, and all
 [mmistakes-template]: https://mmistakes.github.io/minimal-mistakes/
 [mmistakes-gh]: https://github.com/mmistakes
 [mmistakes-contri]: https://github.com/mmistakes/minimal-mistakes/graphs/contributors
-[site-back]: https://github.com/luispuerto/luispuerto.net.back
+[site-back]: https://github.com/luispuerto/luispuerto-net.back
 [netlify.toml]: netlify.toml
 [redirects]: static/_redirects
 [archetype]: archetypes/blog.md
@@ -358,8 +358,8 @@ I would like to specially acknowledge Nuno Coração's work on Blowfish, and all
 [moviequotes]: data/moviequotes.json
 [archive-sc]: layouts/shortcodes/archive.html
 [converter]: tools/jekyll2hugo.rb
-[issues]: https://github.com/luispuerto/luispuerto.net/issues
+[issues]: https://github.com/luispuerto/luispuerto-net/issues
 [SemVer]: https://semver.org/
-[repo-tags]: https://github.com/luispuerto/luispuerto.net/tags
+[repo-tags]: https://github.com/luispuerto/luispuerto-net/tags
 [luispuerto-gh]: https://github.com/luispuerto
-[contributors]: https://github.com/luispuerto/luispuerto.net/graphs/contributors
+[contributors]: https://github.com/luispuerto/luispuerto-net/graphs/contributors

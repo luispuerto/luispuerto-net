@@ -40,9 +40,9 @@ You can check the [full license text][CC-BY-NC-SA] in the [Creative Commons site
 [no-soft-li]: https://choosealicense.com/non-software/
 [mit]: https://opensource.org/licenses/MIT
 [os]: https://opensource.org
-[mit-gh]: https://github.com/luispuerto/luispuerto.net/blob/master/LICENSE
+[mit-gh]: https://github.com/luispuerto/luispuerto-net/blob/main/LICENSE
 [choosealicense.com]: https://choosealicense.com/licenses/mit/
-[L4C]: https://github.com/luispuerto/luispuerto.net/blob/master/LICENSE4VENDORS.md
+[L4C]: https://github.com/luispuerto/luispuerto-net/blob/main/LICENSE4VENDORS.md
 [CC-BY-NC-SA]: https://creativecommons.org/licenses/by-nc-sa/4.0/
 [cc]: https://creativecommons.org
-[cc-gh]: https://github.com/luispuerto/luispuerto.net/blob/master/LICENSE4CONTENT.md
+[cc-gh]: https://github.com/luispuerto/luispuerto-net/blob/main/LICENSE4CONTENT.md
