@@ -89,7 +89,7 @@ html, body { font-family: var(--font-sans); }
 /* Landing hero: taller photo framed on the face, text pushed below it */
 #landing-hero-background { height: clamp(640px, 95vh, 1000px); }
 #landing-hero-background img { object-position: 62% 12%; }
-#landing-hero-background > div { background-color: rgba(var(--color-neutral), 0.35); }
+#landing-hero-background > div { background-color: rgba(var(--color-neutral), 0.1); }
 .dark #landing-hero-background > div { background-color: rgba(var(--color-neutral-800), 0.45); }
 #landing-hero-background ~ section { padding-top: clamp(16rem, 42vh, 30rem); }
 
