@@ -16,17 +16,26 @@ showTableOfContents: false
 _As we were saying yesterday..._
 {{< /lead >}}
 
-With that phrase [(Fray) Luis the Leon][flleon] returned back to teaching in Salamanca after 4 years in a Inquisition prison. This is not my case, or it was, since I'm returning to the blog, but it's true that I've been away from writing for some time now. My [last post][lpost] was more than 6 years ago. It was before we moved to Zürich, on April 2020. We ere still living in Finland and we just had a kid. That was 6 years ago. Since then, a lot of things have happened most of them really good, and some of them just natural and normal, like my father passing away.
+With that phrase [(Fray) Luis the Leon][flleon] returned back to teaching in Salamanca after 4 years in a Inquisition prison because he was defiant and challenged authority and that moment view of the world. This is, of course, not my case, since I'm just returning to this blog, I do not intend to teach anything, nor I have his wit and intellect. Perhaps the only thing we have in common is being from León, but at the same time not from León... His surname was León, but he was not from León, bur from Cuenca. I'm from the province of León, specifically from Ponferrada, but I don't like to be told that I'm from León, but from [El Bierzo][elbierzo].
+
+{{< lead >}}
+But... let's return to the main point of the post, that I get lost in my own thoughts. 
+{{< /lead >}}
+
+I've been away from writing for some time now. My [last post][lpost] was more than 6 years ago. It was before we moved to Zürich, on April 2020. We ere still living in Finland 🇫🇮 and we just had a kid that now is almost 7. Since then, a lot of things have happened most of them really good, and some of them just natural and normal, like my father passing away a little bit of a year ago. 
 
 {{< article link="/blog/2020/04/07/moving-to-zurich/" >}}
 
-I now work in a cocoa trader and transformation company that is based in Zürich and that trades and transform around the 25% of the cocoa and chocolate of the world. My wor 
+Nowadays, I work in a trading and transformation cocoa company that is based in Zürich. It's the biggest in the industry with a current market share of around 25% 
+
+
+and that trades and transform around the 25% of the cocoa and chocolate of the world. My wor 
 
 I have been thinking to move my blog to Hugo for some time now and I finally decided to give it a go with the help of Claude 🤖.
 
 [flleon]: https://en.wikipedia.org/wiki/Luis_de_León
 [lpost]: /blog/2020-04-07-moving-to-zurich.md
-
+[elbierzo]: https://en.wikipedia.org/wiki/El_Bierzo
 <!--
 ================================================================================
 CHEAT SHEET (delete this block before publishing; it is an HTML comment, so it
