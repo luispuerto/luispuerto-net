@@ -1,6 +1,8 @@
 [goldmark]
   [goldmark.renderer]
     unsafe = true
+  [goldmark.renderHooks.link]
+    enableDefault = true
   [goldmark.parser]
     [goldmark.parser.attribute]
       block = true
