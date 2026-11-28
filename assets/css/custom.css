@@ -260,6 +260,11 @@ body > header > .min-h-\[148px\] { min-height: 4.5rem; }
 /* Text column width (Blowfish default: 65ch), same for posts and pages */
 :root { --content-max-width: 80ch; }
 .article-content, #single_header { max-width: var(--content-max-width); }
+/* ch depends on the font size: the header inherits a bigger one than .prose,
+   which made the author bio wider than the post text. Use the same size, and
+   keep the author name as big as it was. */
+#single_header { font-size: 1rem; }
+#single_header .author .font-semibold { font-size: 1.125rem; }
 /* Prev/next navigation under posts spans the full page width */
 article footer.max-w-prose { max-width: none; }
 
