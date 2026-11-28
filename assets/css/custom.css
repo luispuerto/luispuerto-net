@@ -453,3 +453,10 @@ body:has(.error404-bg) #site-footer a:hover { color: rgba(var(--color-primary-70
   -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 1.25rem);
   mask-image: linear-gradient(to bottom, transparent 0, #000 1.25rem);
 }
+
+/* Wide screens: the photo is scaled up to fill the width, so cropping from
+   12% down cut the head into the top menu. Anchor it to its top edge and
+   shift it a bit more instead. */
+@media (min-width: 1800px) {
+  #landing-hero-background img { object-position: 62% 0%; top: 2.5rem; height: calc(100% - 2.5rem); }
+}
