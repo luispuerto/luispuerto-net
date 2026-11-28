@@ -1,18 +1,31 @@
 ---
-title: "Moving to Hugo"
-date: 2026-11-27T23:14:22+01:00
-# lastmod: 2026-11-27T23:14:22+01:00           # uncomment when you update the post
-slug: "moving-to-hugo"
+title: "As We Were Saying Yesterday..."
+date: 2026-11-28T15:55:56.710+01:00 
+#lastmod: 2026-11-27T23:14:22+01:00           # uncomment when you update the post
+slug: "as-we-were-saying-yesterday"
 draft: true
-# summary: ""                    # optional; shown in lists and social cards (default: first paragraph)
+#summary: ""                    # optional; shown in lists and social cards (default: first paragraph)
 categories: [Technology]                   # e.g. [Technology, RStats, GIS, Forestry, Personal]
 tags: [hugo, blog,]                         # e.g. [macOS, homebrew, how-to]
-featureimage: assets/images/blog/2026/jekyll-to-hugo.jpg
+featureimage: assets/images/blog/2026/StockCake-Vintage_Writing_Desk-947727-standard.jpg
 featureimagecaption: ""          # Markdown allowed, e.g. "Photo by X on [Unsplash](https://unsplash.com/...)"
 showTableOfContents: false
 ---
 
-I have been thinking to move my blog to Hugo for some time now and I finally decided to give it a go with the help of Claude 🤖. 
+{{< lead >}}
+_As we were saying yesterday..._
+{{< /lead >}}
+
+With that phrase [(Fray) Luis the Leon][flleon] returned back to teaching in Salamanca after 4 years in a Inquisition prison. This is not my case, or it was, since I'm returning to the blog, but it's true that I've been away from writing for some time now. My [last post][lpost] was more than 6 years ago. It was before we moved to Zürich, on April 2020. We ere still living in Finland and we just had a kid. That was 6 years ago. Since then, a lot of things have happened most of them really good, and some of them just natural and normal, like my father passing away.
+
+{{< article link="/blog/2020/04/07/moving-to-zurich/" >}}
+
+I now work in a cocoa trader and transformation company that is based in Zürich and that trades and transform around the 25% of the cocoa and chocolate of the world. My wor 
+
+I have been thinking to move my blog to Hugo for some time now and I finally decided to give it a go with the help of Claude 🤖.
+
+[flleon]: https://en.wikipedia.org/wiki/Luis_de_León
+[lpost]: /blog/2020-04-07-moving-to-zurich.md
 
 <!--
 ================================================================================
