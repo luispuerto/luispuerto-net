@@ -1,10 +1,10 @@
 ---
 title: "{{ replace .File.ContentBaseName "-" " " | strings.TrimLeft "0123456789 " | title }}"
 date: {{ .Date }}
-# lastmod: {{ .Date }}           # uncomment when you update the post
+#lastmod: {{ .Date }}           # uncomment when you update the post
 slug: "{{ .File.ContentBaseName | strings.TrimLeft "0123456789-" | lower }}"
 draft: true
-# summary: ""                    # optional; shown in lists and social cards (default: first paragraph)
+#summary: ""                    # optional; shown in lists and social cards (default: first paragraph)
 categories: []                   # e.g. [Technology, RStats, GIS, Forestry, Personal]
 tags: []                         # e.g. [macOS, homebrew, how-to]
 featureimage: ""                 # banner; leave empty if the bundle has a feature.jpg
