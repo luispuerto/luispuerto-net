@@ -2,7 +2,7 @@
   [goldmark.renderer]
     unsafe = true
   [goldmark.renderHooks.link]
-    enableDefault = true
+    useEmbedded = "fallback"
   [goldmark.parser]
     [goldmark.parser.attribute]
       block = true
