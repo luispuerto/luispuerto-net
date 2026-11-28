@@ -427,3 +427,29 @@ body:has(.error404-bg) #site-footer strong { color: #000; }
 .dark body:has(.error404-bg) #site-footer strong { color: rgba(var(--color-neutral-100), 1); }
 body:has(.error404-bg) #site-footer a:hover { color: rgba(var(--color-primary-700), 1); }
 .dark body:has(.error404-bg) #site-footer a:hover { color: rgba(var(--color-primary-400), 1); }
+
+/* {{< article >}} cards inside posts: compact (Blowfish prints the full
+   summary and a 300x180 thumbnail, which makes them very tall). */
+.article-content .article-link--shortcode .thumbnail { width: 200px; min-height: 120px; }
+@media (max-width: 767px) {
+  .article-content .article-link--shortcode .thumbnail { width: 100%; min-height: 140px; }
+}
+.article-content .article-link--shortcode h2 { font-size: 1.1rem; line-height: 1.35; margin: 0.25rem 0 0.1rem; }
+.article-content .article-link--shortcode .article-link__summary {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2;
+  overflow: hidden; font-size: 0.9rem; line-height: 1.5;
+}
+.article-content .article-link--shortcode .article-link__summary p { margin: 0; }
+
+/* Landing hero: push the photo down a little, away from the top menu. The photo
+   has almost no wall above the head, so the gap is filled with the wall color (sampled
+   from the photo's top edge) and the photo's top edge fades into it. */
+#landing-hero-background {
+  background: linear-gradient(to right, #77713f, #89864f 50%, #8a8c5a);
+}
+#landing-hero-background img {
+  top: 1.75rem;
+  height: calc(100% - 1.75rem);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 1.25rem);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 1.25rem);
+}
