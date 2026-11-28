@@ -22,11 +22,21 @@ With that phrase [(Fray) Luis the Leon][flleon] returned back to teaching in Sal
 But... let's return to the main point of the post, that I get lost in my own thoughts. 
 {{< /lead >}}
 
-I've been away from writing for some time now. My [last post][lpost] was more than 6 years ago. It was before we moved to Zürich, on April 2020. We ere still living in Finland 🇫🇮 and we just had a kid that now is almost 7. Since then, a lot of things have happened most of them really good, and some of them just natural and normal, like my father passing away a little bit of a year ago. 
+I've been away from writing for some time now. My [last post][lpost] was more than 6 years ago. It was before we moved to Zürich, on April 2020. We ere still living in Finland 🇫🇮 and we just had a kid that now is almost 7. Since then, a lot of things have happened most of them really good, and some of them just natural and normal, like my father passing away a little bit of a year ago.
 
 {{< article link="/blog/2020/04/07/moving-to-zurich/" >}}
 
-Nowadays, I work in a trading and transformation cocoa company that is based in Zürich. It's the biggest in the industry with a current market share of around 25% 
+Nowadays, I work in a trading and transformation cocoa company that is based in Zürich. It's the biggest in the industry with a current market share of around 25%. The name of the company is [Barry Callebaut][BC]. I'm a spatial data engineer in there and my work involves managing and analyzing spatial data related to cocoa sourcing and  production. My work is highly related to the supply chain and sustainability efforts within the company, and nowadays with EUDR compliance requirements as well.
+
+In this 6 years a lot happened... I was in parental leave for a period of time, specially in the beginning when we needed to take care of our newborn and adjust to the new country and to the new family dynamics. After awhile I started to search for new professional opportunities and ways to contribute to my field while balancing family life. In the beginning I worked a little bit as a freelance consultant, and after a while I was hired by a consultancy company in Zürich about sustainability. 
+
+There, in [Quantis], was were came into contact with the corporate sustainability world and learned than beyond the sustainability I knew —[the original one from forestry][fsus] and from where the word is coined— that is related the sustainable use of natural resources in a broader sense, there is a whole framework of corporate sustainability practices, standards, and reporting mechanisms that companies are expected to follow to demonstrate their commitment to environmental and social responsibility. The later one is more related to accounting since the core is related to carbon accounting and Life Cycle Assessment (LCA) [Fermi calculations][fermipro], although now the word sustainability is often used in a corporate context to encompass a wide range of environmental, social, and governance (ESG) considerations. Which is good, right? 
+
+I also had grown professionally and personally during this period, learning to navigate the complexities of corporate sustainability while improving my Python 🐍 skills.
+
+
+
+
 
 
 and that trades and transform around the 25% of the cocoa and chocolate of the world. My wor 
@@ -36,6 +46,10 @@ I have been thinking to move my blog to Hugo for some time now and I finally dec
 [flleon]: https://en.wikipedia.org/wiki/Luis_de_León
 [lpost]: /blog/2020-04-07-moving-to-zurich.md
 [elbierzo]: https://en.wikipedia.org/wiki/El_Bierzo
+[Quantis]: https://www.quantis-intl.com/
+[fsus]: https://en.wikipedia.org/wiki/Sustainability#:~:text=In%20the%20past,applied%20to%20forestry.
+[fermipro]: https://en.wikipedia.org/wiki/Fermi_problem
+[BC]: https://www.barry-callebaut.com/
 <!--
 ================================================================================
 CHEAT SHEET (delete this block before publishing; it is an HTML comment, so it
