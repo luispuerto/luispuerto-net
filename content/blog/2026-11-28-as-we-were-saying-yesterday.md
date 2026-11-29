@@ -1,9 +1,9 @@
 ---
 title: "As We Were Saying Yesterday..."
-date: 2026-11-28T15:55:56.710+01:00 
+date: 2026-11-29T14:13:52.892+01:00 
 #lastmod: 2026-11-27T23:14:22+01:00           # uncomment when you update the post
 slug: "as-we-were-saying-yesterday"
-draft: true
+draft: false
 #summary: ""                    # optional; shown in lists and social cards (default: first paragraph)
 categories: [Professional, Personal] 
 tags: [writing, personal, life, professional]
@@ -46,4 +46,4 @@ See you around! 👋
 [fermipro]: https://en.wikipedia.org/wiki/Fermi_problem
 [BC]: https://www.barry-callebaut.com/
 [Databricks]: https://databricks.com/
-[Google Earth Engine][GEE]: https://earthengine.google.com/
+[GEE]: https://earthengine.google.com/
