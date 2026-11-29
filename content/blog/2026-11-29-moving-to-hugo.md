@@ -24,7 +24,7 @@ I love it! ❤️
 
 I am excited to continue exploring Hugo's capabilities and further enhance my blog with new features and improvements. Usually, when you start doing some changes you never end. Some of the improvement are listed on the [readme of the project][readme].
 
-One of the main changes I did is to remove the comments... why? Because —sorry to say— they were not adding much value an in most of the cases no one was commenting anyway. I prefer to focus on the content itself and the discussions happening elsewhere, like on social media, in forums, or directly via email. If I see that there is a lot of people reaching out to discuss the content, I can always reconsider activate the discussions and we can take the conversation in there. But as you know, I'm not writing this for the others, but for myself and my own enjoyment of sharing ideas and experiences. If othes enjoy them too then that's a bonus.
+One of the main changes I did is to remove the comments... why? Because —sorry to say— they were not adding much value an in most of the cases no one was commenting anyway. I prefer to focus on the content itself and the discussions happening elsewhere, like on social media, in forums, or directly via email. If I see that there is a lot of people reaching out to discuss the content, I can always reconsider activate the discussions and we can take the conversation in there. But as you know, I'm not writing this for the others, but for myself and my own enjoyment of sharing ideas and experiences. If others enjoy them too then that's a bonus.
 
 See you around!
 

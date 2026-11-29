@@ -19,7 +19,7 @@ _As we were saying yesterday..._
 With that phrase, [(Fray) Luis de León][flleon] returned to teaching in Salamanca after more than four years in an Inquisition prison. This is, of course, not my case: I'm just returning to this blog, I don't intend to teach anything, and I have neither his wit nor his intellect. Perhaps the only thing we have in common is being from León, but at the same time not being from León... His surname was León, but he was from Cuenca. I'm from the province of León, specifically from Ponferrada, but I don't like to be told that I'm from León, but rather from [El Bierzo][elbierzo].
 
 {{< lead >}}
-But... let's return to the main point of the post, that I get lost in my own thoughts. 
+But... let's return to the main point of the post, that I get lost in my own thoughts.
 {{< /lead >}}
 
 I've been away from writing for some time now. My [last post][lpost] was more than 6 years ago. It was before we moved to Zürich, on April 2020. We were still living in Finland 🇫🇮 and we just had a kid that now is almost 7. Since then, a lot of things have happened most of them really good, and some of them just natural and normal, like my father passing away a little bit of a year ago.
@@ -34,7 +34,7 @@ It was at [Quantis] that I came into contact with the corporate sustainability w
 
 I also had grown professionally and personally during this period, learning to navigate the complexities of corporate sustainability while improving my Python 🐍 skills and technical expertise in spatial data analysis, specially when compliance is on the line. I learned to use new tools like [Databricks] 🧱 and improve my skills in other ones like PostGIS databases or [Google Earth Engine][GEE] 🌍.
 
-I don't want to bore you now with all the details of my life in the last 6 years, but I would like to share that I'm back and I'm going to (try) stick around... I want to code more in the personal arena and also explore new projects and ideas that interest me. I hope I can document in here and share with others. 
+I don't want to bore you now with all the details of my life in the last 6 years, but I would like to share that I'm back and I'm going to (try) stick around... I want to code more in the personal arena and also explore new projects and ideas that interest me. I hope I can document in here and share with others.
 
 See you around! 👋
 
