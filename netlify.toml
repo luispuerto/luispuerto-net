@@ -6,6 +6,9 @@
   HUGO_VERSION = "0.170.1"
   GO_VERSION = "1.27.4"
   HUGO_ENV = "production"
+  # Keep processed images in Hugo's cacheDir, which Netlify saves between
+  # builds (the default, resources/_gen, isn't saved)
+  HUGO_CACHES_IMAGES_DIR = ":cacheDir/images"
 
 [context.deploy-preview]
   command = "hugo --gc --minify --buildFuture -b $DEPLOY_PRIME_URL"
