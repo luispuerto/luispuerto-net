@@ -85,6 +85,13 @@ html, body { font-family: var(--font-sans); }
   padding: 0 0.15em;
   overflow: visible;
 }
+/* Blowfish >= 3.17 wraps the title in a div with its own font size */
+.main-menu > a[href="/"] > div {
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  overflow: visible;
+}
 
 /* Landing hero: taller photo framed on the face, text pushed below it */
 #landing-hero-background { height: clamp(640px, 95vh, 1000px); }
@@ -150,7 +157,8 @@ figure.align-center img { margin-left: auto; margin-right: auto; }
    like the "Recent" section (Blowfish caps it at max-w-4xl / max-w-3xl). */
 #landing-hero-background ~ section { max-width: none; padding-left: 0; padding-right: 0; }
 #landing-hero-background ~ section > div.max-w-4xl { max-width: none; }
-#landing-hero-background ~ section section.prose { max-width: none; }
+#landing-hero-background ~ section section.prose,
+#landing-hero-background ~ section section.prose > :is(p, ul, ol) { max-width: none; }
 
 /* Archive page (layout carried over from Minimal Mistakes) */
 .archive-quote { border-left: 0; padding-left: 0; font-style: normal; }
@@ -253,18 +261,23 @@ figure.half img, figure.third img { margin: 0; width: 100%; height: 100%; object
 .prose .contact-list a:hover { color: rgba(var(--color-primary-600), 1); }
 .dark .prose .contact-list a:hover { color: rgba(var(--color-primary-400), 1); }
 
-/* Fixed top bar: Blowfish reserves 148px under it; the bar is ~56px tall,
-   which left a big gap above every banner. */
-body > header > .min-h-\[148px\] { min-height: 4.5rem; }
+/* Fixed top bar: Blowfish reserves more space under it than the ~56px the bar
+   needs, which left a big gap above every banner. Matched by position, because
+   the spacer's utility class changes between Blowfish versions. */
+body > header > div:first-child:empty { min-height: 4.5rem; }
 
 /* Text column width (Blowfish default: 65ch), same for posts and pages */
 :root { --content-max-width: 80ch; }
 .article-content, #single_header { max-width: var(--content-max-width); }
+/* Blowfish >= 3.17 sets the column width through this variable */
+.article-layout[data-width="prose"] { --article-width: var(--content-max-width); }
 /* ch depends on the font size: the header inherits a bigger one than .prose,
    which made the author bio wider than the post text. Use the same size, and
    keep the author name as big as it was. */
 #single_header { font-size: 1rem; }
 #single_header .author .font-semibold { font-size: 1.125rem; }
+/* Author photo: Blowfish >= 3.17 shrinks it to 64px */
+#single_header .author img { width: 96px; height: 96px; }
 /* Prev/next navigation under posts spans the full page width */
 article footer.max-w-prose { max-width: none; }
 

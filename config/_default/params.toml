@@ -36,6 +36,7 @@ copyright = "© { year } Luis Puerto · Content [CC BY-NC-SA 4.0](/license/) · 
   cardViewScreenWidth = false
 
 [article]
+  contentAlign = "start" # Blowfish >= 3.17 centers the text column by default
   showDate = true
   showDateUpdated = true
   showAuthor = true
