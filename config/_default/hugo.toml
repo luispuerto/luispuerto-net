@@ -2,7 +2,7 @@ baseURL = "https://luispuerto.net/"
 locale = "en-US"
 defaultContentLanguage = "en"
 title = "Luis Puerto"
-timeZone = "UTC"
+timeZone = "Etc/UTC"
 
 enableRobotsTXT = true
 enableEmoji = true
@@ -12,47 +12,53 @@ buildDrafts = false
 buildFuture = false
 
 [pagination]
-  pagerSize = 10
-  path = "page"
+pagerSize = 10
+path = "page"
 
 [outputs]
-  home = ["HTML", "RSS", "JSON"]
+home = ["HTML", "RSS", "JSON"]
 
 # Keep the old Jekyll feed URL (/feed.xml)
 [outputFormats.RSS]
-  mediaType = "application/rss+xml"
-  baseName = "feed"
+mediaType = "application/rss+xml"
+baseName = "feed"
 
 [taxonomies]
-  tag = "tags"
-  category = "categories"
+tag = "tags"
+category = "categories"
 
 # Keep the old Jekyll URL structure
 [permalinks.page]
-  blog = "/blog/:year/:month/:day/:slug/"
+blog = "/blog/:year/:month/:day/:slug/"
+
 [permalinks.section]
-  blog = "/blog/"
+blog = "/blog/"
+
 [permalinks.taxonomy]
-  tags = "/archive/tags/"
-  categories = "/archive/categories/"
+tags = "/archive/tags/"
+categories = "/archive/categories/"
+
 [permalinks.term]
-  tags = "/archive/tags/:slug/"
-  categories = "/archive/categories/:slug/"
+tags = "/archive/tags/:slug/"
+categories = "/archive/categories/:slug/"
 
 [sitemap]
-  changefreq = "monthly"
-  filename = "sitemap.xml"
-  priority = 0.5
+changefreq = "monthly"
+filename = "sitemap.xml"
+priority = 0.5
 
 [related]
-  threshold = 0
-  toLower = false
-  [[related.indices]]
-    name = "tags"
-    weight = 100
-  [[related.indices]]
-    name = "categories"
-    weight = 100
-  [[related.indices]]
-    name = "date"
-    weight = 10
+threshold = 0
+toLower = false
+
+[[related.indices]]
+name = "tags"
+weight = 100
+
+[[related.indices]]
+name = "categories"
+weight = 100
+
+[[related.indices]]
+name = "date"
+weight = 10
