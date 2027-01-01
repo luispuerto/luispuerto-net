@@ -2,6 +2,11 @@
        (Minimal Mistakes) footer: a "Follow" row with icons, then copyright
        with the licence icons, site links and "Powered by".
        Icons: Font Awesome Free (CC BY 4.0), mounted as a Hugo module (module.toml). */ -}}
+{{- /* Guard: stop the build if a page sets a subtitle that was not shown, e.g.
+       because a Blowfish update moved the partials we wrap */ -}}
+{{- if and .Params.subtitle (not (.Store.Get "subtitleShown")) }}
+  {{- errorf "%s: subtitle is set but was not shown. The home page and layout \"simple\" don't support it (use heroLead on the home page); otherwise check layouts/partials/article-meta/" .Path }}
+{{- end -}}
 {{- $muted := "text-neutral-500 dark:text-neutral-400" -}}
 {{- $link := "site-footer-link hover:text-primary-600 dark:hover:text-primary-400" -}}
 <footer id="site-footer" class="py-10 print:hidden text-sm {{ $muted }}">

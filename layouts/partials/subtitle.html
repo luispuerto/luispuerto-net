@@ -1,0 +1,15 @@
+{{- /* Subtitle under the page title: set `subtitle: "..."` in the front matter
+       (inline Markdown allowed). Called by the wrappers in article-meta/.
+       Blowfish passes scope "single" only from the page header, so cards in
+       lists don't get one. Style: .page-subtitle in assets/css/custom.css. */ -}}
+{{- if reflect.IsMap . }}
+  {{- if eq .scope "single" }}
+    {{- with .context }}
+      {{- $page := . }}
+      {{- with .Params.subtitle }}
+        {{- $page.Store.Set "subtitleShown" true }}
+        <p class="page-subtitle">{{ $page.RenderString . }}</p>
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- end -}}

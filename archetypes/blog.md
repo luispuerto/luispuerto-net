@@ -1,5 +1,6 @@
 ---
 title: "{{ replace .File.ContentBaseName "-" " " | strings.TrimLeft "0123456789 " | title }}"
+#subtitle: ""                   # optional; shown under the title (any page but the home)
 date: {{ .Date }}
 #lastmod: {{ .Date }}           # uncomment when you update the post
 slug: "{{ .File.ContentBaseName | strings.TrimLeft "0123456789-" | lower }}"
