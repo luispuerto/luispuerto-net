@@ -278,6 +278,18 @@ body > header > div:first-child:empty { min-height: 4.5rem; }
 #single_header .author .font-semibold { font-size: 1.125rem; }
 /* Author photo: Blowfish >= 3.17 shrinks it to 64px */
 #single_header .author img { width: 96px; height: 96px; }
+/* Subtitle (layouts/partials/subtitle.html) */
+.page-subtitle {
+  margin: 0.35rem 0 0.5rem;
+  font-size: 1.375rem; line-height: 1.4; font-weight: 500;
+  color: rgba(var(--color-neutral-600), 1);
+}
+.dark .page-subtitle { color: rgba(var(--color-neutral-300), 1); }
+/* It sits in the meta block, which Blowfish hides in print: show only it */
+@media print {
+  div:has(> .page-subtitle) { display: block; }
+  .page-subtitle ~ * { display: none; }
+}
 /* Prev/next navigation under posts spans the full page width */
 article footer.max-w-prose { max-width: none; }
 

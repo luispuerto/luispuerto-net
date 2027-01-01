@@ -4,6 +4,30 @@
 
 [[imports]]
   path = "github.com/nunocoracao/blowfish/v3"
+  # Default mounts (must be redeclared once any mount is defined)
+  [[imports.mounts]]
+    source = "archetypes"
+    target = "archetypes"
+  [[imports.mounts]]
+    source = "assets"
+    target = "assets"
+  [[imports.mounts]]
+    source = "data"
+    target = "data"
+  [[imports.mounts]]
+    source = "i18n"
+    target = "i18n"
+  [[imports.mounts]]
+    source = "layouts"
+    target = "layouts"
+  [[imports.mounts]]
+    source = "static"
+    target = "static"
+  # Second name for the theme's own partials, so the wrappers in
+  # layouts/partials/article-meta/ can call the originals
+  [[imports.mounts]]
+    source = "layouts/partials/article-meta"
+    target = "layouts/partials/blowfish/article-meta"
 
 # Font Awesome Free SVGs (icons CC BY 4.0), usable as {{< icon "fa/brands/github" >}}
 # or {{ partial "icon.html" "fa/solid/house" }}. Only icons actually used end up
